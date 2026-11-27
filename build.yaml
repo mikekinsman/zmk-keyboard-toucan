@@ -21,9 +21,12 @@
 include:
   - board: seeeduino_xiao_ble
     shield: toucan_left rgbled_adapter nice_view_gem
+    artifact-name: toucan2_left
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
   - board: seeeduino_xiao_ble
     shield: toucan_right rgbled_adapter
+    artifact-name: toucan2_right
   - board: seeeduino_xiao_ble
     shield: settings_reset
+    artifact-name: toucan2_settings_reset
